@@ -13,7 +13,7 @@
     "@anthropic-ai/sdk": "^0.63.1",
     "@dodopayments/ingestion-blueprints": "file:../",
     "@google/genai": "^1.22.0",
-    "ai": "^5.0.51",
+    "ai": "^5.0.52",
     "dotenv": "^17.2.2",
     "groq-sdk": "^0.32.0",
     "openai": "^5.23.0"
