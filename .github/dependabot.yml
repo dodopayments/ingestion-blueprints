@@ -13,3 +13,17 @@ updates:
     labels:
       - "dependencies"
     open-pull-requests-limit: 5
+
+  # package-lock.json is the lockfile (npm ci in CI). Dodo SDK bumps are grouped.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      dodo:
+        patterns:
+          - "dodopayments*"
+          - "@dodopayments/*"
+    labels:
+      - "dependencies"
+    open-pull-requests-limit: 5
