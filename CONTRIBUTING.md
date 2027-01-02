@@ -38,7 +38,7 @@ We welcome suggestions for new features or improvements. Please use the issue te
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 22+ 
 - Bun (recommended) or npm
 - Git
 
