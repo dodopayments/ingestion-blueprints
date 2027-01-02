@@ -21,5 +21,6 @@ jobs:
         with:
           enabled: ${{ vars.SAFE_CHAIN_ENABLED != 'false' }}
       - run: npm ci
+      - run: npm run lint
       - run: npm run typecheck
       - run: npm run build
